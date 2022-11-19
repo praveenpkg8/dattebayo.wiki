@@ -55,8 +55,12 @@ Services:
 1. User creation
 2. Referral management
 3. Verification
+- OTP verification
+- email verification
+- docs verification
+- ID card verification 
 4. Document management
-5. Id card generation
+5. ID card generation
 
 User Journey
 ----
