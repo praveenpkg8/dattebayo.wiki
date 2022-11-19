@@ -119,12 +119,10 @@ Verify email notification - continuous polling or socket opening
 
 API Convention
 ---
-POST /api/v1/brothers
-PATCH /api/v1/brothers
-
-POST /api/v1/documents
-POST /api/v1/brothers/username
-
-POST /api/v1/verify/referal-code
-POST /api/v1/verify/email
-POST /api/v1/verify/phone
+- POST /api/v1/brothers
+- PATCH /api/v1/brothers
+- POST /api/v1/documents
+- POST /api/v1/brothers/username
+- POST /api/v1/verify/referal-code
+- POST /api/v1/verify/email
+- POST /api/v1/verify/phone
