@@ -136,5 +136,5 @@ API Convention
 7. POST /api/v1/verify/phone
 8. POST /api/v1/approve/documents
 9. POST /api/v1/approve/ID-card
-10. POST /api/v1/approve/brothers
+10. PATCH /api/v1/approve/brothers
 
