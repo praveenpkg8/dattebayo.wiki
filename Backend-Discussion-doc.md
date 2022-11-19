@@ -55,10 +55,10 @@ Services:
 1. User creation
 2. Referral management
 3. Verification
-- OTP verification
-- email verification
-- docs verification
-- ID card verification 
+   - OTP verification
+   - email verification
+   - docs verification
+   - ID card verification 
 4. Document management
 5. ID card generation
 
