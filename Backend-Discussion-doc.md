@@ -72,6 +72,8 @@ Account
 - id
 - name
 - sudo name
+- gender
+- DoB
 - email
 - phone number
 - Alt phone number
