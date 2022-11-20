@@ -1,3 +1,5 @@
+
+```
 type Address struct {
 	DoorNo string `json:"door_no"`
 	StreetName string `json:"street_name"`
@@ -7,8 +9,9 @@ type Address struct {
 	Country string `json:"country"`
 	PinCode string `json:"pin_code"`
 }
+```
 
-
+```
 type PersonalDetails struct {
 	Id string `json:"id,omitempty"`
 	UserId string `json:"user_id"`
@@ -18,8 +21,8 @@ type PersonalDetails struct {
 	CurrentAddress Address `json:"current_address"`
 	PermanentAddress Address `json:"permanent_address"`
 }
- 
-
+``` 
+```
 type Brothers struct {
 	Id string `json:"id,omitempty"`
 	Name string `json:"name"`
@@ -28,3 +31,4 @@ type Brothers struct {
 	ApprovalStatus string `json:"approval_status"`
 
 }
+```
