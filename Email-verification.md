@@ -9,10 +9,12 @@ Email verification logic
 
 
 Steps to code for 
+---
 1. Verification email
-> Generate the JWT token with email and account ID and hash it with the server
-> Send it to the SMTP server for the verification mail to the user
-> The get request handler for verification would be accessed for verification
-> Once hashed and checked 
-> Allow the next step of contact creation to be achieved
+* Generate the JWT token with email and account ID and hash it with the server
+* Send it to the SMTP server for the verification mail to the user
+* The get request handler for verification would be accessed for verification
+* Once hashed and checked 
+* Allow the next step of contact creation to be achieved
  
+
